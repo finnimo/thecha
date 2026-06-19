@@ -1,6 +1,6 @@
 # Installation 
 1. Clone this repo/download thecha.sh
-2. Move script to a dir in PATH
+2. Move script to a dir in PATH and make it executable
 ```terminal
 cp thecha.sh ~/.local/bin/thecha
 chmod +x ~/.local/bin/thecha
